@@ -7,11 +7,11 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=yusraimran" alt="yusraimran" /></a> </p>
 
-- 🔭 I’m currently learning from FAST-NUCES [Bootsrap-website](https://github.com/YusraImran/Bootstrap-Website)
+- 🔭 I’m currently learning from FAST-NUCES 
 
 - 🌱 I’m currently learning **MERN stack**
 
-- 💬 Ask me about **HTML CSS BOOTSTARP JAVASCRIPT React NODEJS MANGODB**
+- 💬 Ask me about **HTML CSS BOOTSTARP JAVASCRIPT React NODEJS MANGODB claude**
 
 - 📫 How to reach me **Yusraimran146@gmail.com**
 
